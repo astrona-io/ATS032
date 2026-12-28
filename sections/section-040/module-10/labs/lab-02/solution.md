@@ -65,10 +65,10 @@ The last command prints `v1.36.6`. `kubeadm` itself is now new, but the cluster 
 
 ## Step 4: Plan and apply the control-plane upgrade
 
-`kubeadm upgrade plan` checks the health of the cluster and shows what `apply` would change:
+`kubeadm upgrade plan` checks the health of the cluster and shows what `apply` would change. Name the version that you want. Without a version, kubeadm looks up the newest releases online, and it can suggest a newer patch than the one you installed:
 
 ```sh
-sudo kubeadm upgrade plan
+sudo kubeadm upgrade plan v1.36.6
 ```
 
 The important part of the output is the table of components and the command to run (shortened here):
@@ -77,13 +77,13 @@ The important part of the output is the table of components and the command to r
 [upgrade/versions] Cluster version: 1.35.10
 [upgrade/versions] kubeadm version: v1.36.6
 [upgrade/versions] Target version: v1.36.6
-[upgrade/versions] Latest version in the v1.35 series: v1.35.10
+[upgrade/versions] Latest version in the v1.35 series: v1.36.6
 
 Components that must be upgraded manually after you have upgraded the control plane with 'kubeadm upgrade apply':
 COMPONENT   NODE           CURRENT    TARGET
 kubelet     controlplane   v1.35.10   v1.36.6
 
-Upgrade to the latest stable version:
+Upgrade to the latest version in the v1.35 series:
 
 COMPONENT                 NODE           CURRENT    TARGET
 kube-apiserver            controlplane   v1.35.10   v1.36.6
@@ -98,7 +98,7 @@ You can now apply the upgrade by executing the following command:
 	kubeadm upgrade apply v1.36.6
 ```
 
-The first table says that `kubeadm` will not upgrade the `kubelet`; you do that in the next step. Now apply the upgrade. `--yes` answers the confirmation question:
+The first table says that `kubeadm` will not upgrade the `kubelet`; you do that in the next step. The heading of the second table still says `v1.35 series`. kubeadm prints that heading when you name a version yourself, so read the `TARGET` column instead: it shows `v1.36.6`. Now apply the upgrade. `--yes` answers the confirmation question:
 
 ```sh
 sudo kubeadm upgrade apply v1.36.6 --yes

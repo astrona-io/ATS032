@@ -86,10 +86,10 @@ The new `kubeadm` is in place. It has not changed the cluster yet: the control p
 
 ## Plan and apply on the control-plane node
 
-Before kubeadm changes anything, ask it what it would do. `kubeadm upgrade plan` checks the health of the cluster and reads the kubeadm configuration that is stored in the cluster. Then it lists the versions before and after the upgrade:
+Before kubeadm changes anything, ask it what it would do. `kubeadm upgrade plan` checks the health of the cluster and reads the kubeadm configuration that is stored in the cluster. Then it lists the versions before and after the upgrade. Name the version that you want. Without a version, kubeadm looks up the newest releases online, and it can suggest a newer patch than the one you installed:
 
 ```sh
-sudo kubeadm upgrade plan
+sudo kubeadm upgrade plan v1.36.6
 ```
 
 The output is shortened to the version tables:
@@ -102,7 +102,7 @@ Components that must be upgraded manually after you have upgraded the control pl
 COMPONENT   NODE           CURRENT    TARGET
 kubelet     controlplane   v1.35.10   v1.36.6
 
-Upgrade to the latest stable version:
+Upgrade to the latest version in the v1.35 series:
 
 COMPONENT                 NODE           CURRENT    TARGET
 kube-apiserver            controlplane   v1.35.10   v1.36.6
@@ -117,7 +117,7 @@ You can now apply the upgrade by executing the following command:
 	kubeadm upgrade apply v1.36.6
 ```
 
-The first table says that you must upgrade the kubelet by hand. The second table lists what `kubeadm upgrade apply` changes: the control-plane static Pods, `kube-proxy`, CoreDNS and etcd.
+The first table says that you must upgrade the kubelet by hand. The second table lists what `kubeadm upgrade apply` changes: the control-plane static Pods, `kube-proxy`, CoreDNS and etcd. The heading of the second table still says `v1.35 series`. kubeadm prints that heading when you name a version yourself, so read the `TARGET` column instead: it shows `v1.36.6`.
 
 Run the command that the plan gives. Without `--yes`, kubeadm asks you to confirm with `y`. The flag answers for you:
 
