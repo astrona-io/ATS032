@@ -48,8 +48,6 @@ The drawing shows the life of one minor version. A cluster that is still on that
 
 To compare a record with your cluster, you need the exact version of the running API server. The first command prints the version of the client and of the server. The second command asks the API server for its own version document.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl version
 kubectl get --raw /version

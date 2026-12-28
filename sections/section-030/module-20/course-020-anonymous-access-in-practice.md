@@ -26,8 +26,6 @@ The drawing shows the path of a request without a credential. The difference bet
 
 The playground starts with a binding that you have to find. First you need a way to send requests without a credential. Define this helper in your shell on the playground, if it is not defined there yet. It prints the HTTP status code of a request from a `probe` Pod, and its second argument is `anon`, `token` or `bad`.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 call_api() {
   kubectl -n starfleet exec -i deployment/probe -- python - "$@" <<'PY'

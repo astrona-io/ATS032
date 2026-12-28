@@ -33,8 +33,6 @@ In a `kubeadm` cluster, etcd runs as a static Pod. A static Pod is a Pod that th
 
 The playground has the client tool `etcdctl` on the host. It needs three certificate options, because etcd listens on TLS (Transport Layer Security) and asks every client for a certificate. The files under `/etc/kubernetes/pki/etcd` belong to `root`, so the commands need `sudo`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n kube-system get pods -l component=etcd
 sudo etcdctl --endpoints=https://127.0.0.1:2379 --cacert=/etc/kubernetes/pki/etcd/ca.crt --cert=/etc/kubernetes/pki/etcd/server.crt --key=/etc/kubernetes/pki/etcd/server.key endpoint health

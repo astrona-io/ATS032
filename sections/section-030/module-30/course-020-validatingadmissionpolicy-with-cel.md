@@ -36,8 +36,6 @@ The drawing shows that the binding decides where the policy is active. The polic
 
 Now build a real rule: nobody may create a Service of type `NodePort` in `outpost`. A NodePort Service opens a port on every node, so more of the cluster is reachable from the network. Save this as `vap-no-nodeport.yaml`:
 
-<!-- astrona:playground:renew -->
-
 ```yaml
 apiVersion: admissionregistration.k8s.io/v1
 kind: ValidatingAdmissionPolicy

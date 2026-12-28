@@ -23,8 +23,6 @@ The drawing shows the four layers on the left and where you read each version on
 
 Start with the nodes. Every node object has a `status.nodeInfo` section, and the kubelet fills it in. It holds the kubelet version, the container runtime and its version, the operating system image, the kernel version and the architecture. The command below prints a table with these fields for every node.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get nodes -o custom-columns=NAME:.metadata.name,KUBELET:.status.nodeInfo.kubeletVersion,RUNTIME:.status.nodeInfo.containerRuntimeVersion,OS:.status.nodeInfo.osImage,KERNEL:.status.nodeInfo.kernelVersion
 ```

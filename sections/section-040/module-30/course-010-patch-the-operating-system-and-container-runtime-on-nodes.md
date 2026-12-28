@@ -23,8 +23,6 @@ The drawing shows the four layers of the `controlplane` node and which routine p
 
 Before you patch anything, you need to know what the node runs now. The node object shows the operating system image, the kernel and the runtime version. Read them for every node before and after a patch, so that the change is visible. On the host, `uname -r` prints the running kernel, and `containerd --version` prints the version of the runtime program:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get nodes -o custom-columns=NAME:.metadata.name,OS:.status.nodeInfo.osImage,KERNEL:.status.nodeInfo.kernelVersion,RUNTIME:.status.nodeInfo.containerRuntimeVersion
 uname -r

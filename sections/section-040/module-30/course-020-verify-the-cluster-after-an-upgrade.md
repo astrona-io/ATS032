@@ -32,8 +32,6 @@ The check starts with the nodes. Every node must be `Ready`, with no `Scheduling
 - The endpoint `/readyz` says whether it can serve requests.
 - The `verbose` option lists each internal check.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get nodes -o wide
 kubectl get --raw='/livez?verbose'

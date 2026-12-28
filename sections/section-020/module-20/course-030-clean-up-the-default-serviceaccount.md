@@ -8,8 +8,6 @@ On this page, you find such a binding in the playground and remove it. Then you 
 
 The playground has one such case. In `starfleet`, the Role `pod-access` lets its subjects read pods, and the RoleBinding `default-pod-access` gives the Role to the `default` account. First ask the API server what `default` may do, and then list the bindings of the namespace. The `-o wide` output has a column `SERVICEACCOUNTS` that shows each ServiceAccount subject as `namespace/name`.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl auth can-i get pods -n starfleet --as=system:serviceaccount:starfleet:default
 kubectl auth can-i --list -n starfleet --as=system:serviceaccount:starfleet:default

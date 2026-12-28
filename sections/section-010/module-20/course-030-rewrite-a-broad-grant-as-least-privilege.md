@@ -12,8 +12,6 @@ Three sources can answer that question: the application documentation, the audit
 
 For the crew, the need is stated: read Pods in `outpost` and read their logs. The built-in `view` role gives much more. It also reads Services, ConfigMaps, Deployments and many other objects. The first command below shows one of the extra reads, and the second shows the part that the crew needs.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl auth can-i list services -n outpost --as=jane --as-group=starfleet-crew
 kubectl auth can-i get pods --subresource=log -n outpost --as=jane --as-group=starfleet-crew

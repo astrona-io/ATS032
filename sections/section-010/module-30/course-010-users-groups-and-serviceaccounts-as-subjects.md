@@ -24,8 +24,6 @@ The drawing shows how each field of a credential turns into a user name or a gro
 
 You can see the certificate fields yourself. The first command creates a private key and a certificate signing request with the subject above. A certificate signing request (CSR) is the file that asks a certificate authority to sign a certificate. The second command prints the subject of the request.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 openssl req -new -newkey rsa:2048 -nodes -keyout jane.key -subj "/CN=jane/O=outpost-observers" -out jane.csr
 openssl req -in jane.csr -noout -subject

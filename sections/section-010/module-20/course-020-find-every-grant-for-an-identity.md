@@ -24,8 +24,6 @@ The default output of `kubectl get` hides the subjects of a binding. The `-o cus
 
 The first command lists the ClusterRoleBindings with the role and the subjects. The second lists the RoleBindings of all namespaces and adds a namespace column. The namespace matters, because a RoleBinding grants access only in its own namespace.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get clusterrolebindings -o custom-columns=NAME:.metadata.name,ROLE:.roleRef.name,KIND:.subjects[*].kind,SUBJECT:.subjects[*].name
 kubectl get rolebindings --all-namespaces -o custom-columns=NAMESPACE:.metadata.namespace,NAME:.metadata.name,ROLEKIND:.roleRef.kind,ROLE:.roleRef.name,KIND:.subjects[*].kind,SUBJECT:.subjects[*].name

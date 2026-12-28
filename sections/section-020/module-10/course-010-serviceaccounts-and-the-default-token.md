@@ -34,8 +34,6 @@ The kubelet refreshes the file before the token expires. So the application shou
 
 Now look at a real pod. Start with the pod `shuttle`. The first command lists the ServiceAccounts in `starfleet`. The second prints which account the pod uses. The third lists the names of its volumes.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet get serviceaccount
 kubectl -n starfleet get pod shuttle -o jsonpath='{.spec.serviceAccountName}{"\n"}'

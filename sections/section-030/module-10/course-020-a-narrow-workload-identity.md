@@ -22,8 +22,6 @@ The drawing shows how the three objects work together. The Pod runs as `lister`,
 
 All three objects go in one file, so you create them with one command.
 
-<!-- astrona:playground:renew -->
-
 Save this as `serviceaccount-lister.yaml`:
 
 ```yaml

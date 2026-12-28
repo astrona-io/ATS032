@@ -134,13 +134,6 @@ Strict guidelines:
   new lab. The part itself ends with `## Common pitfalls`; it has no
   `## Your mission` section or lab commands, because the platform shows the
   lab right after it.
-- **Renew the playground before hands-on work.** Every reading part that
-  runs commands has `<!-- astrona:playground:renew -->` exactly once, on its
-  own line, right before the first hands-on step (the first "Save this as"
-  or the first command block), so the playground timer is reset before the
-  learner needs the playground. Not on landing pages (they carry
-  `<!-- astrona:playground -->`), summary pages (they carry
-  `<!-- astrona:playground:destroy -->`) or pages without commands.
 - **Mermaid without HTML.** The platform renders Mermaid with HTML labels
   switched off, so `<br/>` and any other HTML tag break the drawing. Rules:
   - One line per box, no `<br/>`, no HTML. Keep the box to the thing's name

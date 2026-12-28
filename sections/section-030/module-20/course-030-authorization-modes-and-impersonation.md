@@ -14,8 +14,6 @@ The API server flag `--authorization-mode` takes a comma-separated list of autho
 
 When no authorizer allows the request, the API server refuses it with `403`. Now look at the list on the playground.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n kube-system get pod -l component=kube-apiserver -o jsonpath='{range .items[0].spec.containers[0].command[*]}{@}{"\n"}{end}' | grep -e authorization -e anonymous
 ```

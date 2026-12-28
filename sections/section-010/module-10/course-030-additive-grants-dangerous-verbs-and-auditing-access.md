@@ -19,8 +19,6 @@ A binding to any of those groups reaches the ServiceAccount too. The effective p
 
 The drawing shows that every binding that reaches `shuttle`, directly or through one of its groups, adds rules to the same total, and nothing takes rules away.
 
-<!-- astrona:playground:renew -->
-
 The playground shows this with a second path to the same permission. A RoleBinding named `shuttle-view` in `outpost` binds the `view` ClusterRole to `shuttle`, so `shuttle` can list Pods there. To add a second path, save this as `role-pod-lister.yaml`:
 
 ```yaml

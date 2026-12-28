@@ -26,8 +26,6 @@ A third source matters as well. A projected volume is a pod volume that can requ
 
 With these rules in mind, start with the pods. The command below prints one line for each pod in all namespaces. The `custom-columns` output picks fields by their path, and a field that is not set prints as `<none>`. The first listing has many system pods in `kube-system`, so the second command limits the view to the `outpost` namespace.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get pods -A -o custom-columns=NAMESPACE:.metadata.namespace,NAME:.metadata.name,SERVICEACCOUNT:.spec.serviceAccountName,AUTOMOUNT:.spec.automountServiceAccountToken
 kubectl get pods -n outpost -o custom-columns=NAME:.metadata.name,SERVICEACCOUNT:.spec.serviceAccountName,AUTOMOUNT:.spec.automountServiceAccountToken

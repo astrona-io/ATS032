@@ -33,8 +33,6 @@ Now try both levels on a real example. The `outpost` namespace gets a new Servic
 
 Two pods use the account. The pod `quiet-reader` leaves the pod-level field out. The pod `quiet-override` sets it to `true`.
 
-<!-- astrona:playground:renew -->
-
 Save this as `serviceaccount-quiet.yaml`:
 
 ```yaml

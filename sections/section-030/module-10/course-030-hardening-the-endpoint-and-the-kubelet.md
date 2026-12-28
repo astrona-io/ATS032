@@ -20,8 +20,6 @@ The kubelet on every node reads its settings from a configuration file and from 
 
 You can see the flags of the running API server through the API with `kubectl`. This is read-only and needs no `sudo`.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n kube-system get pod -l component=kube-apiserver -o jsonpath='{range .items[0].spec.containers[0].command[*]}{@}{"\n"}{end}'
 ```
