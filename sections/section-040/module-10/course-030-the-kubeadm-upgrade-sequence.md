@@ -34,8 +34,6 @@ The first tool to upgrade is `kubeadm` itself, because the new `kubeadm` knows h
 
 Open a shell with `astrona ssh astro-ats-032-playground-040-01`, and change the repository line from `v1.35` to `v1.36`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 cat /etc/apt/sources.list.d/kubernetes.list
 sudo sed -i 's#/v1.35/#/v1.36/#' /etc/apt/sources.list.d/kubernetes.list

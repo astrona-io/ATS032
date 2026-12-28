@@ -135,7 +135,7 @@ Strict guidelines:
   `## Your mission` section or lab commands, because the platform shows the
   lab right after it.
 - **Renew the playground before hands-on work.** Every reading part that
-  runs commands has `<!-- astrona:playground:renew -->` exactly once, on its
+  runs commands has ` ` exactly once, on its
   own line, right before the first hands-on step (the first "Save this as"
   or the first command block), so the playground timer is reset before the
   learner needs the playground. Not on landing pages (they carry

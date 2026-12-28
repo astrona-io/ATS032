@@ -26,8 +26,6 @@ The kubelet uses this API for the token in every projected volume. You can use i
 
 The command prints the JWT on one line. Run it only in a terminal that nobody else sees, and do not paste the value anywhere. The shortest lifetime the API accepts is ten minutes. The API server can also return a shorter lifetime than you ask for, if its own maximum is lower.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n outpost get serviceaccount reporter || kubectl -n outpost create serviceaccount reporter
 kubectl -n outpost create token reporter --duration=10m

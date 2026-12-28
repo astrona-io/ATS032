@@ -8,8 +8,6 @@ On this page, you do both on the playground, which now runs Kubernetes 1.36. In 
 
 To talk to etcd, a client needs its address and the right certificates. In a kubeadm cluster, etcd runs as a static Pod on the control-plane node, and its command line holds every setting a client needs. Open a shell with `astrona ssh astro-ats-032-playground-040-01`. This command prints one flag per line:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n kube-system get pod -l component=etcd -o jsonpath='{range .items[0].spec.containers[0].command[*]}{@}{"\n"}{end}'
 ```

@@ -42,8 +42,6 @@ The drawing shows that a failed call has the same result as a deny under `Fail`,
 
 You do not need a working webhook to see this behaviour. This configuration points at a Service that does not exist. It matches only ConfigMaps in `outpost` that carry the label `review: required`. Save it as `webhook-require-review.yaml`:
 
-<!-- astrona:playground:renew -->
-
 ```yaml
 apiVersion: admissionregistration.k8s.io/v1
 kind: ValidatingWebhookConfiguration

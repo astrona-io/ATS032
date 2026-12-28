@@ -27,8 +27,6 @@ Now find these bindings with `kubectl`. The playground has two bindings that mat
 
 The `-o wide` output prints the Role and the subjects of each binding. For a binding that names a ServiceAccount, the `SERVICEACCOUNTS` column shows `namespace/name`. For a group, the `GROUPS` column shows the group name.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n outpost get rolebindings -o wide
 kubectl get clusterrolebindings -o wide

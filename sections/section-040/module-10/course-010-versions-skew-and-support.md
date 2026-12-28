@@ -43,8 +43,6 @@ The kubelet may run up to three minor versions older than the API server. That a
 
 The rules only help if you know what runs. Open a shell on the playground with `astrona ssh astro-ats-032-playground-040-01`. Start with the client and the server: `kubectl version` prints the version of `kubectl` itself and the version that the API server reports.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl version
 ```

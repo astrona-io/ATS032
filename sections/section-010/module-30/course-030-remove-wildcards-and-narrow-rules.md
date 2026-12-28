@@ -20,8 +20,6 @@ The drawing shows what each star in the rule reaches. Together, the three stars 
 
 The playground has such a Role. The Role `crew-operator` in `outpost` is bound to the group `outpost-crew`. The first command asks whether the crew can read Secrets. The second asks whether it can create bindings, which would let a crew member give any role of the namespace to anyone.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl auth can-i get secrets -n outpost --as=jane --as-group=outpost-crew
 kubectl auth can-i create rolebindings.rbac.authorization.k8s.io -n outpost --as=jane --as-group=outpost-crew

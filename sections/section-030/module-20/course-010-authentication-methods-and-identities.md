@@ -27,8 +27,6 @@ A valid credential gives an identity. A missing credential gives an anonymous ca
 
 Start with your own identity. The `kubectl auth whoami` command sends a `SelfSubjectReview` to the API server. This is a request that asks the API server which identity it gave to the request itself. The answer is the identity that the authorizer sees, not the one you assume.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl auth whoami
 ```

@@ -34,8 +34,6 @@ The best way to see these checks is to call the API the way a workload does. The
 
 Define a shell function in the playground shell. It runs a small Python script in a `probe` Pod and prints only the HTTP status code. The first argument is the request path. The second is `anon` for no credential, or `token` for the mounted ServiceAccount token. The script keeps certificate checking on, so the call also verifies the identity of the API server.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 call_api() {
   kubectl -n starfleet exec -i deployment/probe -- python - "$@" <<'PY'

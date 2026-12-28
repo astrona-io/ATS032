@@ -37,8 +37,6 @@ A budget can also block a drain forever. A PDB with `minAvailable: 2` on a Deplo
 
 Now try it on the playground. The playground has one node, `controlplane`, and every Pod runs on it. On a cluster with several nodes, a drain moves Pods to the other nodes. Here there is no other node, so the scheduler has nowhere to put an evicted Pod, and the new Pod stays `Pending`. That makes the effect of a drain and of a budget easy to see.
 
-<!-- astrona:playground:renew -->
-
 The Deployment `probe` has two replicas. Save this as `pdb-probe-budget.yaml`. It allows one replica to be down at a time:
 
 ```yaml

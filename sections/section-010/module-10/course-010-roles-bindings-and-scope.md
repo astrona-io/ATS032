@@ -53,8 +53,6 @@ Before you change anything, look at the identity. The first command below shows 
 
 `kubectl auth can-i` sends a `SubjectAccessReview` request to the API server. The API server runs the same authorization that a real request would run, and answers yes or no. The `--as` flag makes `kubectl` act as another identity. Your `cluster-admin` role allows you to do this.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet get serviceaccount shuttle
 kubectl auth can-i list configmaps -n outpost --as=system:serviceaccount:starfleet:shuttle

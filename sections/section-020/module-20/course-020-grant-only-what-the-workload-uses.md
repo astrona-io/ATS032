@@ -24,8 +24,6 @@ The file below holds three objects. The ServiceAccount `shuttle-reader` keeps th
 
 A rule with `resourceNames` works for `get`, `update` and `delete`. It does not limit `list` or `watch` unless the request uses a field selector on `metadata.name`. So do not use `resourceNames` to limit those two verbs.
 
-<!-- astrona:playground:renew -->
-
 Save this as `rbac-shuttle-reader.yaml`:
 
 ```yaml

@@ -21,8 +21,6 @@ The drawing shows which broad group reaches which built-in role. Only `system:ma
 
 The command below prints three of these bindings. The `-o wide` output has a `GROUPS` column that shows the group of each binding.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get clusterrolebinding cluster-admin system:basic-user system:discovery -o wide
 ```

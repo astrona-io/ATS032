@@ -34,8 +34,6 @@ Names that start with `system:` belong to Kubernetes components. The API server 
 
 Now look at the built-in roles in the playground. The first command lists the four roles. The second command prints the rules of `view` as a table of resources and verbs:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get clusterrole view edit admin cluster-admin
 kubectl describe clusterrole view

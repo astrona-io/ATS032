@@ -20,8 +20,6 @@ The drawing compares the two setups. With one shared account, a permission meant
 
 Before you change anything, look at the accounts the pods use today. The `starfleet` namespace runs the Deployment `probe` and the pod `shuttle`, and neither of them names a ServiceAccount. The first command below lists the account of every pod in the namespace. The second command lists the ServiceAccounts that exist.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl -n starfleet get pods -o custom-columns=NAME:.metadata.name,SERVICEACCOUNT:.spec.serviceAccountName
 kubectl -n starfleet get serviceaccounts

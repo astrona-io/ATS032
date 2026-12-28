@@ -34,8 +34,6 @@ The drawing shows that only the `enforce` mode rejects a Pod. A violation of the
 
 Before you add any label, see what the API server does without one. In the playground, `outpost` has no Pod Security labels, so no standard applies. Save this as `pod-privileged.yaml`. The container asks for privileged mode, the strongest request a Pod can make:
 
-<!-- astrona:playground:renew -->
-
 ```yaml
 apiVersion: v1
 kind: Pod

@@ -29,8 +29,6 @@ Start with the ServiceAccount `scout`. A ServiceAccount is an identity for a wor
 
 The first command asks about Secrets. The second asks about creating bindings. The third asks about nodes, which are cluster-scoped objects, so they live outside any namespace.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl auth can-i get secrets -n outpost --as=system:serviceaccount:starfleet:scout
 kubectl auth can-i create rolebindings.rbac.authorization.k8s.io -n outpost --as=system:serviceaccount:starfleet:scout

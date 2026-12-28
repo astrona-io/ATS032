@@ -15,8 +15,6 @@ The token in such a Secret has no expiry and is not tied to a pod. Anyone who re
 
 The field selector `type` finds these Secrets across the cluster. The custom columns add the account name from the annotation. The backslash before each dot is needed, because the annotation key itself contains dots.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 kubectl get secrets -A --field-selector type=kubernetes.io/service-account-token
 kubectl get secrets -A --field-selector type=kubernetes.io/service-account-token -o custom-columns=NAMESPACE:.metadata.namespace,NAME:.metadata.name,SERVICEACCOUNT:'.metadata.annotations.kubernetes\.io/service-account\.name'
